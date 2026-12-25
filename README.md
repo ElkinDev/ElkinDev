@@ -45,4 +45,4 @@ Products taken from idea to production, ready to try.
 
 ### Get in touch
 
-[Open an issue here](https://github.com/ElkinDev/ElkinDev/issues/new) to talk about a team or a project. Issues are public, so leave private details out. My other work: [my page](https://iam.elkindev.workers.dev/).
+Email me at [niklerk23@gmail.com](mailto:niklerk23@gmail.com) to talk about a team or a project. You can also [open an issue here](https://github.com/ElkinDev/ElkinDev/issues/new); issues are public, so leave private details out. My other work: [my page](https://iam.elkindev.workers.dev/).
