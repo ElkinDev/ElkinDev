@@ -45,4 +45,4 @@ Products taken from idea to production, ready to try.
 
 ### Get in touch
 
-Email me at [niklerk23@gmail.com](mailto:niklerk23@gmail.com) to talk about a team or a project. You can also [open an issue here](https://github.com/ElkinDev/ElkinDev/issues/new); issues are public, so leave private details out. My other work: [my page](https://elkindev.com/).
+Email me at [niklerk23@gmail.com](mailto:niklerk23@gmail.com) with an idea, a project or a question about .NET, React, cloud, AI or AI video. You can also [open an issue here](https://github.com/ElkinDev/ElkinDev/issues/new); issues are public, so leave private details out. My other work: [my page](https://elkindev.com/).
