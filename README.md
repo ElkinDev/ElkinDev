@@ -1,4 +1,4 @@
-<a href="https://iam.elkindev.workers.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Senior Full Stack Developer. .NET, React, Cloud &amp; AI" width="846"></picture></a>
+<a href="https://elkindev.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Senior Full Stack Developer. .NET, React, Cloud &amp; AI" width="846"></picture></a>
 
 15+ years modernizing enterprise platforms in banking, tax, automotive and logistics. I use AI coding agents every day to deliver faster, with code review and automated testing at every step.
 
@@ -45,4 +45,4 @@ Products taken from idea to production, ready to try.
 
 ### Get in touch
 
-Email me at [niklerk23@gmail.com](mailto:niklerk23@gmail.com) to talk about a team or a project. You can also [open an issue here](https://github.com/ElkinDev/ElkinDev/issues/new); issues are public, so leave private details out. My other work: [my page](https://iam.elkindev.workers.dev/).
+Email me at [niklerk23@gmail.com](mailto:niklerk23@gmail.com) to talk about a team or a project. You can also [open an issue here](https://github.com/ElkinDev/ElkinDev/issues/new); issues are public, so leave private details out. My other work: [my page](https://elkindev.com/).
